@@ -22,7 +22,7 @@ Cette descente sur terrain avait pour but de :
 
 <p align="center">
   
-  <img src="Image/goalsale-accueil.png" alt="Accueil Goalaxie LiveSale" width="32%" />
+ 
   <img src="Image/goalsale-activite-stock.png" alt="Suivi activité et stock Goalaxie LiveSale" width="32%" />
   <img src="Image/equipe-terrain.png" alt="Équipe lors de la descente sur terrain" width="32%" />
 </p>
