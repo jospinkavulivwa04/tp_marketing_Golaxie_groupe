@@ -21,6 +21,7 @@ Cette descente sur terrain avait pour but de :
 * *La résilience locale :* utilisation locale et *mode hors connexion* afin de continuer à vendre même sans accès Internet.
 
 <p align="center">
+  
   <img src="Image/goalsale-accueil.png" alt="Accueil Goalaxie LiveSale" width="32%" />
   <img src="Image/goalsale-activite-stock.png" alt="Suivi activité et stock Goalaxie LiveSale" width="32%" />
   <img src="Image/equipe-terrain.png" alt="Équipe lors de la descente sur terrain" width="32%" />
@@ -32,7 +33,7 @@ Cette descente sur terrain avait pour but de :
 
 | # | Commerce / Établissement | Localisation / Adresse | Téléphone | Activité / Produits | Interlocuteur | Observations / Remarques |
 | :- | :--- | :--- | :--- | :--- | :--- | :--- |
-| *1* | *Quincaillerie Bon Berger* | Rue Kin, Galerie Siriwayo N°2 | 082 7072 110 | Vente accessoires quincaillerie | Homme et femme | Email : Non renseigné |
+| *1* | *Quincaillerie Bon Berger* | Rue Kin, Galerie Siriwayo N°2 | 082 7072 110 | Vente accessoires quincaillerie | Homme et femme | Email : Non renseigné, Intéressé |
 | *2* | *Clinique de beauté KAVITHI* | Rue Kinshasa, en face de l'Hôtel Maïda | 0992 06 1877 / 089 7682 148 | Vente produits de beauté | Homme | — |
 | *3* | *Point de vente (Bâtiment Hôtel Maïda)* | Rue Kinshasa, Bâtiment Hôtel Maïda | Non renseigné | Vente moto d'occasion | Femme | *Pas de système informatique* |
 | *4* | *DAKAWASHOP* | Avenue Jeanphete, Rue Kin | 0995 87 57 01 | Style homme | Homme | — |
