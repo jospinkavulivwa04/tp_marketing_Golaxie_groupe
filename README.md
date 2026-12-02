@@ -1,4 +1,4 @@
-escente sur Terrain — Goalaxie LiveSale (Marketing de l'Innovation Technologique)
+Descente sur Terrain Goalaxie LiveSale ( Pour le cours de Marketing de l'Innovation Technologique)
 
 Rapport de prospection et d'explication de l'application *Goalaxie LiveSale* (livesale.goalaxie.com), réalisé dans le cadre du cours de *Marketing de l'Innovation Technologique*.
 
@@ -36,10 +36,10 @@ Cette descente sur terrain avait pour but de :
 | *1* | *Quincaillerie Bon Berger* | Rue Kin, Galerie Siriwayo N°2 | 082 7072 110 | Vente accessoires quincaillerie | Homme et femme | Email : Non renseigné, Intéressé |
 | *2* | *Clinique de beauté KAVITHI* | Rue Kinshasa, en face de l'Hôtel Maïda | 0992 06 1877 / 089 7682 148 | Vente produits de beauté | Homme | — |
 | *3* | *Point de vente (Bâtiment Hôtel Maïda)* | Rue Kinshasa, Bâtiment Hôtel Maïda | Non renseigné | Vente moto d'occasion | Femme | *Pas de système informatique* |
-| *4* | *DAKAWASHOP* | Avenue Jeanphete, Rue Kin | 0995 87 57 01 | Style homme | Homme | — |
-| *5* | *KAYANDA FASHION* | Avenue Jeanphete, Rue Kin | 082 37 34 875 | Style homme | Homme | — |
+| *4* | *DAKAWASHOP* | Avenue Jeanphete, Rue Kin | 0995 87 57 01 | Style homme | Homme | A contact|
+| *5* | *KAYANDA FASHION* | Avenue Jeanphete, Rue Kin | 082 37 34 875 | Style homme | Homme |  A contact |
 | *6* | *KAYANDA FASHION* (2e entrée / fiche) | Avenue Jeanphete, Rue Kin | 082 37 34 875 | Style homme | Homme | Doublon de fiche noté sur le terrain |
-| *7* | *Établissement Mulumbi Rangi KMR* | Rue Présidentiel | 0811 795 123 | Vente pagne | Femme | — |
+| *7* | *Établissement Mulumbi Rangi KMR* | Rue Présidentiel | 0811 795 123 | Vente pagne | Femme | A contact |
 
 ---
 
@@ -61,5 +61,5 @@ Cette descente sur terrain avait pour but de :
 * *Muhindo Kahiyomera Samy*
 * *Kambale Kasomo Sage*
 * *Pilipili Charles*
-* *Kalume Patient
+* Kalume Patient
 
